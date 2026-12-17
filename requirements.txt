@@ -1,0 +1,11 @@
+datasets==3.6.0
+transformers>=4.40.0
+torch
+accelerate
+scikit-learn
+seaborn
+matplotlib
+tqdm
+wordcloud
+sentence-transformers
+umap-learn
