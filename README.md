@@ -60,12 +60,6 @@ Dataset: [HateXplain](https://github.com/punyajoy/HateXplain)
 | normal | 0.7484 | 0.7417 | 0.7450 |
 | offensive | 0.5460 | 0.5091 | 0.5269 |
 
-### Class-Weighted CrossEntropy
-- Test accuracy: 0.6788
-- Test macro F1: 0.6710
-
-Conclusion: class weighting did not improve overall macro F1. The main bottleneck is the ambiguous `offensive` class, not simple class imbalance.
-
 ## Figures
 - `results/eda_figures/label_distribution.png`
 - `results/eda_figures/post_length_distribution.png`
