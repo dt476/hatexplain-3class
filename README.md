@@ -61,7 +61,7 @@ Dataset: [HateXplain](https://github.com/punyajoy/HateXplain)
 | offensive | 0.5460 | 0.5091 | 0.5269 |
 
 ## Figures
-- `results/eda_figures/label_distribution.png`
+- `results/eda_figures/rationale_length_distribution.png`
 - `results/eda_figures/tfidf_svd.png`
 - `results/eda_figures/wordcloud_hatespeech.png`
 - `results/eda_figures/wordcloud_normal.png`
