@@ -62,8 +62,10 @@ Dataset: [HateXplain](https://github.com/punyajoy/HateXplain)
 
 ## Figures
 - `results/eda_figures/label_distribution.png`
-- `results/eda_figures/post_length_distribution.png`
 - `results/eda_figures/tfidf_svd.png`
+- `results/eda_figures/wordcloud_hatespeech.png`
+- `results/eda_figures/wordcloud_normal.png`
+- `results/eda_figures/wordcloud_offensive.png`
 - `results/training_curves_baseline.png`
 - `results/confusion_matrix_baseline.png`
 
@@ -73,7 +75,6 @@ Dataset: [HateXplain](https://github.com/punyajoy/HateXplain)
 3. Install `requirements.txt`.
 4. Run `01_eda_cleaning.ipynb`.
 5. Run `02_baseline_distilbert.ipynb`.
-6. Run `03_class_weight_experiment.ipynb`.
 
 ## Notes
 - Do not upload dataset or model weights to GitHub.
